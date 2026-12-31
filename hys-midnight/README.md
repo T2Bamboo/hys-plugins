@@ -1,15 +1,15 @@
 # Hys Midnight
 
-Theme tối cho [Hys](https://github.com/2noScript/hys) với nền xám than, chữ sáng và con trỏ vàng.
+Theme tối cho [Hys](https://github.com/T2Bamboo/hys) với nền xám than, chữ sáng và con trỏ vàng.
 
 ## Cài đặt và áp dụng
 
 ```sh
-hys plugin add 2noScript/hys-plugins --name hys-midnight
-hys theme use 2noScript/hys-plugins --name hys-midnight
+hys plugin add T2Bamboo/hys-plugins --name hys-midnight
+hys theme use T2Bamboo/hys-plugins --name hys-midnight
 ```
 
-Bạn cũng có thể vào **Extensions → Manage Plugins & Themes…**, nhập repo `2noScript/hys-plugins` và ID `hys-midnight`, chọn **Preview**, **Install** rồi **Use**.
+Bạn cũng có thể vào **Extensions → Manage Plugins & Themes…**, nhập repo `T2Bamboo/hys-plugins` và ID `hys-midnight`, chọn **Preview**, **Install** rồi **Use**.
 
 ## Tùy chỉnh
 
@@ -26,7 +26,7 @@ Bạn cũng có thể vào **Extensions → Manage Plugins & Themes…**, nhập
 ## Cập nhật hoặc gỡ
 
 ```sh
-hys plugin update 2noScript/hys-plugins --name hys-midnight
+hys plugin update T2Bamboo/hys-plugins --name hys-midnight
 hys theme use default
-hys plugin remove 2noScript/hys-plugins --name hys-midnight
+hys plugin remove T2Bamboo/hys-plugins --name hys-midnight
 ```
