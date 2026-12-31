@@ -1,0 +1,8 @@
+{
+  "backgroundColor": "#252525",
+  "foregroundColor": "#c7c7c7",
+  "cursorColor": "#fad000",
+  "selectionColor": "#45455e",
+  "borderColor": "#383838",
+  "colors": { "cyan": "#00eeee", "green": "#50fa7b" }
+}

@@ -1,0 +1,34 @@
+{
+  "manifest_version": 2,
+  "id": "2noscript.hys-plugins",
+  "name": "Hys Plugins",
+  "description": "Scripts and themes for Hys Terminal",
+  "version": "1.0.0",
+  "kind": "plugins_pack",
+  "api_version": 1,
+  "repository": "https://github.com/2noScript/hys-plugins",
+  "author": {
+    "name": "2noScript",
+    "github": "2noScript",
+    "avatar_url": "https://github.com/2noScript.png"
+  },
+  "requires": [],
+  "items": [
+    {
+      "id": "hys-status",
+      "name": "Hys Status",
+      "description": "Show a notification with the status.show command.",
+      "kind": "script",
+      "version": "1.0.1",
+      "entry": "hys-status/dist/index.cjs"
+    },
+    {
+      "id": "hys-midnight",
+      "name": "Hys Midnight",
+      "description": "Charcoal background with a gold cursor.",
+      "kind": "theme",
+      "version": "1.0.0",
+      "entry": "hys-midnight/theme.json"
+    }
+  ]
+}
